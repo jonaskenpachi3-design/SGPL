@@ -1,0 +1,69 @@
+// Tokens de design do SGPL-TI Local.
+// Cores ficam em variáveis CSS (para o tema escuro); medidas ficam em variáveis Sass.
+
+$font-display: "Iowan Old Style", "Charter", "Palatino Linotype", Georgia, serif;
+$font-body: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+
+$bp-md: 960px;
+$bp-sm: 600px;
+$rail-w: 248px;
+$r-sm: 5px;
+$r-md: 9px;
+$ease: cubic-bezier(.2, .7, .2, 1);
+
+:root {
+  // superfícies
+  --paper: #edf0f4;
+  --sheet: #ffffff;
+  --sheet-2: #f5f7fa;
+  --rule: #d5dbe5;
+  // texto
+  --ink: #15223a;
+  --ink-2: #536076;
+  // ação principal: azul de tinta
+  --brand: #0b4f8a;
+  --brand-ink: #ffffff;
+  --brand-tint: #e2ecf7;
+  // estados
+  --ok: #1d7550;
+  --ok-tint: #dff1e8;
+  --warn: #9a5800;
+  --warn-tint: #fcebcb;
+  --bad: #b3261e;
+  --bad-tint: #fadfdb;
+  --info: #0b4f8a;
+  --info-tint: #e2ecf7;
+  // barra lateral
+  --rail: #0f1f39;
+  --rail-ink: #cdd6e4;
+  --rail-dim: #8191ab;
+  --rail-on: #ffffff;
+  --rail-on-bg: #1b3358;
+  --signal: #f0a63a;
+  --shadow: 0 1px 0 rgba(15, 31, 57, .04), 0 14px 28px -20px rgba(15, 31, 57, .35);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0c1523;
+    --sheet: #14203a;
+    --sheet-2: #192846;
+    --rule: #2a3a59;
+    --ink: #e6ebf4;
+    --ink-2: #a2aec4;
+    --brand: #6aa8ee;
+    --brand-ink: #08121f;
+    --brand-tint: #17335a;
+    --ok: #5cc596;
+    --ok-tint: #12362a;
+    --warn: #f0b04f;
+    --warn-tint: #3d2c0f;
+    --bad: #ff8f84;
+    --bad-tint: #43201d;
+    --info: #8fbdf4;
+    --info-tint: #17335a;
+    --rail: #09111f;
+    --rail-on-bg: #15284a;
+    --shadow: 0 1px 0 rgba(0, 0, 0, .3), 0 14px 28px -20px rgba(0, 0, 0, .7);
+  }
+}

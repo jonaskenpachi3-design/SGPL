@@ -1,0 +1,8 @@
+// SGPL-TI Local: folha de estilos principal.
+// Gerar o CSS: npm run css  (compilador de apoio)  ou  npm run css:sass  (Dart Sass)
+@use "tokens" as *;
+@use "base" as *;
+@use "layout" as *;
+@use "components" as *;
+@use "dashboard" as *;
+@use "print" as *;

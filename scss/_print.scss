@@ -1,0 +1,46 @@
+@media print {
+  .rail,
+  .no-print,
+  #toast {
+    display: none !important;
+  }
+
+  .shell {
+    display: block;
+  }
+
+  .stage {
+    max-width: none;
+    padding: 0;
+  }
+
+  body {
+    background: #fff;
+    color: #000;
+  }
+
+  .block,
+  .board,
+  .queue,
+  .table-wrap {
+    box-shadow: none;
+    border-color: #bbb;
+  }
+
+  body.pd .shell {
+    display: none;
+  }
+
+  body.pd .drawer {
+    position: static;
+    width: auto;
+    height: auto;
+    box-shadow: none;
+    animation: none;
+  }
+
+  body.pd .drawer__head button,
+  body.pd .drawer__foot {
+    display: none;
+  }
+}

@@ -1,0 +1,172 @@
+@use "tokens" as *;
+
+.shell {
+  display: grid;
+  grid-template-columns: $rail-w minmax(0, 1fr);
+  min-height: 100vh;
+}
+
+// Barra lateral
+.rail {
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  height: 100vh;
+  padding: 26px 14px 20px;
+  overflow: auto;
+  color: var(--rail-ink);
+  background: var(--rail);
+
+  &__brand {
+    padding: 0 10px 18px;
+  }
+
+  &__name {
+    font-family: $font-display;
+    font-size: 1.3rem;
+    font-weight: 600;
+    line-height: 1.1;
+    color: #fff;
+  }
+
+  &__sub {
+    margin-top: 4px;
+    font-size: .8rem;
+    color: var(--rail-dim);
+  }
+
+  &__group {
+    margin: 18px 10px 6px;
+    font-size: .8rem;
+    font-weight: 600;
+    color: var(--rail-dim);
+  }
+
+  &__link {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 10px;
+    border-radius: $r-sm;
+    color: var(--rail-ink);
+    text-decoration: none;
+    transition: background .15s, color .15s;
+
+    &:hover {
+      background: rgba(255, 255, 255, .06);
+      color: #fff;
+    }
+
+    &.is-on {
+      background: var(--rail-on-bg);
+      color: var(--rail-on);
+      font-weight: 600;
+
+      &::before {
+        content: "";
+        position: absolute;
+        left: -14px;
+        top: 7px;
+        bottom: 7px;
+        width: 4px;
+        border-radius: 0 3px 3px 0;
+        background: var(--signal);
+      }
+    }
+  }
+}
+
+// Área principal
+.stage {
+  width: 100%;
+  max-width: 1320px;
+  padding: 38px 44px 72px;
+}
+
+.page-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 14px 18px;
+  margin-bottom: 28px;
+
+  &__sub {
+    margin: 8px 0 0;
+    color: var(--ink-2);
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: auto;
+  }
+}
+
+.cols {
+  display: grid;
+  grid-template-columns: minmax(0, 1.75fr) minmax(280px, 1fr);
+  gap: 34px;
+  align-items: start;
+}
+
+.section-title {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin: 0 0 12px;
+
+  a {
+    font-size: .9rem;
+  }
+}
+
+.stack {
+  display: grid;
+  gap: 30px;
+}
+
+@media (max-width: $bp-md) {
+  .shell {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .rail {
+    position: static;
+    flex-direction: row;
+    align-items: center;
+    height: auto;
+    padding: 10px 12px;
+    overflow-x: auto;
+
+    &__brand,
+    &__group {
+      display: none;
+    }
+
+    &__link {
+      white-space: nowrap;
+
+      &.is-on::before {
+        left: 8px;
+        right: 8px;
+        top: auto;
+        bottom: -2px;
+        width: auto;
+        height: 3px;
+        border-radius: 3px;
+      }
+    }
+  }
+
+  .stage {
+    padding: 24px 18px 56px;
+  }
+
+  .cols {
+    grid-template-columns: 1fr;
+  }
+}

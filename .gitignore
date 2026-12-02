@@ -1,0 +1,4 @@
+node_modules/
+.idea/
+sgpl-ti-backup*.json
+.DS_Store

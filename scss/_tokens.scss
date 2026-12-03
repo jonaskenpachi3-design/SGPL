@@ -40,6 +40,8 @@ $ease: cubic-bezier(.2, .7, .2, 1);
   --rail-on: #ffffff;
   --rail-on-bg: #1b3358;
   --signal: #f0a63a;
+  --scroll-track: #e8ecf2;
+  --scroll-thumb: #6f89ad;
   --shadow: 0 1px 0 rgba(15, 31, 57, .04), 0 14px 28px -20px rgba(15, 31, 57, .35);
 }
 
@@ -64,6 +66,8 @@ $ease: cubic-bezier(.2, .7, .2, 1);
     --info-tint: #17335a;
     --rail: #09111f;
     --rail-on-bg: #15284a;
+    --scroll-track: #0c1523;
+    --scroll-thumb: #6aa8ee;
     --shadow: 0 1px 0 rgba(0, 0, 0, .3), 0 14px 28px -20px rgba(0, 0, 0, .7);
   }
 }

@@ -175,9 +175,10 @@
     pointer-events: none;
   }
 
-  input {
+  input:not([type="checkbox"]) {
     width: 260px;
-    padding-left: 34px;
+    min-width: 0;
+    padding-left: 36px;
   }
 }
 
@@ -405,7 +406,18 @@ textarea {
     grid-template-columns: 1fr;
   }
 
-  .search input {
+  .page-head__actions {
+    width: 100%;
+    margin-left: 0;
+    flex-wrap: wrap;
+  }
+
+  .search {
+    flex: 1 1 200px;
+    min-width: 0;
+  }
+
+  .search input:not([type="checkbox"]) {
     width: 100%;
   }
 

@@ -24,6 +24,8 @@
   --rail-on: #ffffff;
   --rail-on-bg: #1b3358;
   --signal: #f0a63a;
+  --scroll-track: #e8ecf2;
+  --scroll-thumb: #6f89ad;
   --shadow: 0 1px 0 rgba(15, 31, 57, .04), 0 14px 28px -20px rgba(15, 31, 57, .35);
 }
 
@@ -48,6 +50,8 @@
     --info-tint: #17335a;
     --rail: #09111f;
     --rail-on-bg: #15284a;
+    --scroll-track: #0c1523;
+    --scroll-thumb: #6aa8ee;
     --shadow: 0 1px 0 rgba(0, 0, 0, .3), 0 14px 28px -20px rgba(0, 0, 0, .7);
   }
 }
@@ -56,6 +60,29 @@
 *::before,
 *::after {
   box-sizing: border-box;
+}
+* {
+  scrollbar-color: var(--scroll-thumb) var(--scroll-track);
+  scrollbar-width: thin;
+}
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  border-radius: 999px;
+  background: var(--scroll-track);
+}
+::-webkit-scrollbar-thumb {
+  border: 2px solid var(--scroll-track);
+  border-radius: 999px;
+  background: var(--scroll-thumb);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--brand);
+}
+::-webkit-scrollbar-corner {
+  background: var(--scroll-track);
 }
 html {
   -webkit-text-size-adjust: 100%;
@@ -433,9 +460,10 @@ textarea {
   color: var(--ink-2);
   pointer-events: none;
 }
-.search input {
+.search input:not([type="checkbox"]) {
   width: 260px;
-  padding-left: 34px;
+  min-width: 0;
+  padding-left: 36px;
 }
 input:not([type="checkbox"]),
 select,
@@ -628,7 +656,16 @@ textarea {
   .form-grid {
     grid-template-columns: 1fr;
   }
-  .search input {
+  .page-head__actions {
+    width: 100%;
+    margin-left: 0;
+    flex-wrap: wrap;
+  }
+  .search {
+    flex: 1 1 200px;
+    min-width: 0;
+  }
+  .search input:not([type="checkbox"]) {
     width: 100%;
   }
   .drawer__head,

@@ -4,7 +4,7 @@
 .board {
   overflow: hidden;
   border: 1px solid var(--rule);
-  border-radius: $r-md;
+  border-radius: 14px;
   background: var(--sheet);
   box-shadow: var(--shadow);
 
@@ -162,11 +162,19 @@
 .figures {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 0 30px;
-  margin: 26px 0 34px;
-  padding: 20px 0;
-  border-top: 1px solid var(--rule);
-  border-bottom: 1px solid var(--rule);
+  gap: 12px;
+  margin: 24px 0 32px;
+  padding: 0;
+  border: 0;
+
+  > div {
+    min-height: 112px;
+    padding: 18px 16px;
+    border: 1px solid var(--rule);
+    border-radius: 12px;
+    background: var(--sheet);
+    box-shadow: var(--shadow);
+  }
 
   &__num {
     font-family: $font-display;
@@ -206,7 +214,7 @@
   overflow: hidden;
   list-style: none;
   border: 1px solid var(--rule);
-  border-radius: $r-md;
+  border-radius: 12px;
   background: var(--sheet);
   box-shadow: var(--shadow);
 
@@ -282,7 +290,7 @@
 .block {
   padding: 18px 20px;
   border: 1px solid var(--rule);
-  border-radius: $r-md;
+  border-radius: 12px;
   background: var(--sheet);
   box-shadow: var(--shadow);
 

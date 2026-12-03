@@ -6,24 +6,24 @@ $font-body: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, "Hel
 
 $bp-md: 960px;
 $bp-sm: 600px;
-$rail-w: 248px;
+$rail-w: 268px;
 $r-sm: 5px;
 $r-md: 9px;
 $ease: cubic-bezier(.2, .7, .2, 1);
 
 :root {
   // superfícies
-  --paper: #edf0f4;
+  --paper: #f3f5f8;
   --sheet: #ffffff;
   --sheet-2: #f5f7fa;
   --rule: #d5dbe5;
   // texto
-  --ink: #15223a;
-  --ink-2: #536076;
+  --ink: #17233a;
+  --ink-2: #657188;
   // ação principal: azul de tinta
-  --brand: #0b4f8a;
+  --brand: #315c9d;
   --brand-ink: #ffffff;
-  --brand-tint: #e2ecf7;
+  --brand-tint: #eaf0fa;
   // estados
   --ok: #1d7550;
   --ok-tint: #dff1e8;
@@ -34,7 +34,7 @@ $ease: cubic-bezier(.2, .7, .2, 1);
   --info: #0b4f8a;
   --info-tint: #e2ecf7;
   // barra lateral
-  --rail: #0f1f39;
+  --rail: #111d33;
   --rail-ink: #cdd6e4;
   --rail-dim: #8191ab;
   --rail-on: #ffffff;

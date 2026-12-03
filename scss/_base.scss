@@ -21,6 +21,7 @@ body {
   color: var(--ink);
   background: var(--paper);
   font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
 }
 
 h1,

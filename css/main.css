@@ -1,15 +1,15 @@
 /* Gerado por tools/build-css.js a partir de scss/main.scss. Não edite este arquivo. */
 
 :root {
-  --paper: #edf0f4;
+  --paper: #f3f5f8;
   --sheet: #ffffff;
   --sheet-2: #f5f7fa;
   --rule: #d5dbe5;
-  --ink: #15223a;
-  --ink-2: #536076;
-  --brand: #0b4f8a;
+  --ink: #17233a;
+  --ink-2: #657188;
+  --brand: #315c9d;
   --brand-ink: #ffffff;
-  --brand-tint: #e2ecf7;
+  --brand-tint: #eaf0fa;
   --ok: #1d7550;
   --ok-tint: #dff1e8;
   --warn: #9a5800;
@@ -18,7 +18,7 @@
   --bad-tint: #fadfdb;
   --info: #0b4f8a;
   --info-tint: #e2ecf7;
-  --rail: #0f1f39;
+  --rail: #111d33;
   --rail-ink: #cdd6e4;
   --rail-dim: #8191ab;
   --rail-on: #ffffff;
@@ -66,6 +66,7 @@ body {
   color: var(--ink);
   background: var(--paper);
   font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
 }
 h1,
 h2,
@@ -133,7 +134,7 @@ textarea {
 
 .shell {
   display: grid;
-  grid-template-columns: 248px minmax(0, 1fr);
+  grid-template-columns: 268px minmax(0, 1fr);
   min-height: 100vh;
 }
 .rail {
@@ -143,30 +144,37 @@ textarea {
   flex-direction: column;
   gap: 2px;
   height: 100vh;
-  padding: 26px 14px 20px;
+  padding: 28px 16px 20px;
   overflow: auto;
   color: var(--rail-ink);
-  background: var(--rail);
+  background: linear-gradient(180deg, var(--rail) 0%, #0d1729 100%);
+  border-right: 1px solid rgba(255, 255, 255, .05);
 }
 .rail__brand {
-  padding: 0 10px 18px;
+  margin: 0 4px 12px;
+  padding: 4px 10px 18px;
+  border-bottom: 1px solid rgba(255, 255, 255, .08);
 }
 .rail__name {
-  font-family: "Iowan Old Style", "Charter", "Palatino Linotype", Georgia, serif;
-  font-size: 1.3rem;
+  font-family: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  font-size: 1.22rem;
   font-weight: 600;
   line-height: 1.1;
   color: #fff;
+  letter-spacing: -.02em;
 }
 .rail__sub {
-  margin-top: 4px;
-  font-size: .8rem;
+  margin-top: 6px;
+  font-size: .76rem;
+  line-height: 1.35;
   color: var(--rail-dim);
 }
 .rail__group {
-  margin: 18px 10px 6px;
-  font-size: .8rem;
-  font-weight: 600;
+  margin: 16px 10px 5px;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
   color: var(--rail-dim);
 }
 .rail__link {
@@ -174,42 +182,46 @@ textarea {
   display: flex;
   align-items: center;
   gap: 12px;
-  padding: 8px 10px;
-  border-radius: 5px;
+  min-height: 42px;
+  padding: 9px 12px;
+  border-radius: 9px;
   color: var(--rail-ink);
   text-decoration: none;
   transition: background .15s, color .15s;
 }
 .rail__link:hover {
-  background: rgba(255, 255, 255, .06);
+  background: rgba(255, 255, 255, .07);
   color: #fff;
 }
 .rail__link.is-on {
-  background: var(--rail-on-bg);
+  background: linear-gradient(90deg, rgba(106, 168, 238, .22), rgba(106, 168, 238, .1));
   color: var(--rail-on);
   font-weight: 600;
 }
 .rail__link.is-on::before {
   content: "";
   position: absolute;
-  left: -14px;
+  left: -16px;
   top: 7px;
   bottom: 7px;
   width: 4px;
   border-radius: 0 3px 3px 0;
   background: var(--signal);
+  box-shadow: 0 0 14px rgba(240, 166, 58, .45);
 }
 .stage {
   width: 100%;
-  max-width: 1320px;
-  padding: 38px 44px 72px;
+  max-width: 1360px;
+  padding: 36px 42px 72px;
 }
 .page-head {
   display: flex;
   flex-wrap: wrap;
   align-items: flex-end;
   gap: 14px 18px;
-  margin-bottom: 28px;
+  margin-bottom: 26px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--rule);
 }
 .page-head__sub {
   margin: 8px 0 0;
@@ -283,7 +295,7 @@ textarea {
   gap: 8px;
   padding: 8px 15px;
   border: 1px solid var(--rule);
-  border-radius: 9px;
+  border-radius: 8px;
   background: var(--sheet);
   font-weight: 550;
   cursor: pointer;
@@ -367,7 +379,7 @@ textarea {
 .table-wrap {
   overflow: auto;
   border: 1px solid var(--rule);
-  border-radius: 9px;
+  border-radius: 12px;
   background: var(--sheet);
   box-shadow: var(--shadow);
 }
@@ -630,7 +642,7 @@ textarea {
 .board {
   overflow: hidden;
   border: 1px solid var(--rule);
-  border-radius: 9px;
+  border-radius: 14px;
   background: var(--sheet);
   box-shadow: var(--shadow);
 }
@@ -764,11 +776,18 @@ textarea {
 .figures {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 0 30px;
-  margin: 26px 0 34px;
-  padding: 20px 0;
-  border-top: 1px solid var(--rule);
-  border-bottom: 1px solid var(--rule);
+  gap: 12px;
+  margin: 24px 0 32px;
+  padding: 0;
+  border: 0;
+}
+.figures > div {
+  min-height: 112px;
+  padding: 18px 16px;
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  background: var(--sheet);
+  box-shadow: var(--shadow);
 }
 .figures__num {
   font-family: "Iowan Old Style", "Charter", "Palatino Linotype", Georgia, serif;
@@ -801,7 +820,7 @@ textarea {
   overflow: hidden;
   list-style: none;
   border: 1px solid var(--rule);
-  border-radius: 9px;
+  border-radius: 12px;
   background: var(--sheet);
   box-shadow: var(--shadow);
 }
@@ -862,7 +881,7 @@ textarea {
 .block {
   padding: 18px 20px;
   border: 1px solid var(--rule);
-  border-radius: 9px;
+  border-radius: 12px;
   background: var(--sheet);
   box-shadow: var(--shadow);
 }
